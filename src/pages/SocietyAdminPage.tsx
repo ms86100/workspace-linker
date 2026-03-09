@@ -1,0 +1,1 @@
+export default () => <div><h1>Society Admin</h1></div>;

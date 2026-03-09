@@ -1,0 +1,1 @@
+export default () => <div><h1>Collective Buy</h1></div>;

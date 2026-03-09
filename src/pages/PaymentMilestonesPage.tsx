@@ -1,0 +1,1 @@
+export default () => <div><h1>Payment Milestones</h1></div>;

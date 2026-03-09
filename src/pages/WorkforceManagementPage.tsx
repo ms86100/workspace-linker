@@ -1,0 +1,1 @@
+export default () => <div><h1>Workforce Management</h1></div>;

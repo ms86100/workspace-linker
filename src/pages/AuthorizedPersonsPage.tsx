@@ -1,0 +1,1 @@
+export default () => <div><h1>Authorized Persons</h1></div>;

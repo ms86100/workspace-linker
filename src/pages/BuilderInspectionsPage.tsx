@@ -1,0 +1,1 @@
+export default () => <div><h1>Builder Inspections</h1></div>;

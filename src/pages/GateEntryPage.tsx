@@ -1,0 +1,1 @@
+export default () => <div><h1>Gate Entry</h1></div>;

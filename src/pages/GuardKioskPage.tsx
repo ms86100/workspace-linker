@@ -1,0 +1,1 @@
+export default () => <div><h1>Guard Kiosk</h1></div>;

@@ -1,0 +1,1 @@
+export default () => <div><h1>Worker Attendance</h1></div>;

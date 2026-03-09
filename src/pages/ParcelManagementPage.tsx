@@ -1,0 +1,1 @@
+export default () => <div><h1>Parcel Management</h1></div>;
