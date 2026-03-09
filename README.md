@@ -1,5 +1,7 @@
 # Welcome to your Lovable project
 
+> Hello from Lovable! 👋 This commit triggers the GitHub bidirectional sync.
+
 ## Project info
 
 **URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
