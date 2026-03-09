@@ -1,0 +1,1 @@
+export default () => <div><h1>Security Audit</h1></div>;

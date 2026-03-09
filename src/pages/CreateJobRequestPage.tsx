@@ -1,0 +1,1 @@
+export default () => <div><h1>Create Job Request</h1></div>;

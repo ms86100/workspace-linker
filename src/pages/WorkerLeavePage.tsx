@@ -1,0 +1,1 @@
+export default () => <div><h1>Worker Leave</h1></div>;

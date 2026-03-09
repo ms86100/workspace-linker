@@ -1,0 +1,1 @@
+export default () => <div><h1>Delivery Partner Management</h1></div>;
