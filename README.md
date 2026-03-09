@@ -1,6 +1,6 @@
 # Welcome to your Lovable project
 
-> Welcome from Lovable! 🎉
+> Hello from Sagar! 👋
 
 ## Project info
 
