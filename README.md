@@ -1,6 +1,6 @@
 # Welcome to your Lovable project
 
-> Hello from Lovable! 👋 This commit triggers the GitHub bidirectional sync.
+> Welcome from Lovable! 🎉
 
 ## Project info
 
